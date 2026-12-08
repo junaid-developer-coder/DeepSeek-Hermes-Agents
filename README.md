@@ -1,6 +1,6 @@
 # DeepSeek + Hermes Agent Installation Guide
-<img src="assets/images/deepseek.png" alt="Alt text" width="400">
-
+<p align="center">
+  <img src="assets/images/20261204_213008.png" alt="Description" width="180">
 
 <p align="center">
   <strong>Install Hermes Agent and connect it to DeepSeek AI</strong><br>
